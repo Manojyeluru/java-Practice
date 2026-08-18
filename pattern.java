@@ -18,3 +18,5 @@ class PrimeNumber {
         System.out.println(isPrime(num));
     }
 }
+
+
